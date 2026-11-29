@@ -28,10 +28,6 @@ This webpage changes a paragraph when the user clicks the "Change Message" butto
 3. Click the "Change Message" button.
 4. The paragraph changes to "Hello there!".
 
-**Output screenshot:**
-![Output Screenshots](screenshots/Q1-output.png)
-
-
 ---
 
 ## Question 2 – Smart Number Validator
@@ -48,25 +44,19 @@ This webpage accepts a number from the user and checks whether it is lower than,
 - Event handling using `addEventListener()`.
 
 **How to run:**
-
 1. Open the `Q2-Number-Validator` folder.
 2. Open `index.html` in a web browser.
 3. Enter a number and click "Check".
 4. The webpage displays the appropriate validation message.
 
 **Test cases:**
-
 | Input | Expected Result |
 |---|---|
-| 5 | The number is lower than 10 |
+| -2 | The number is lower than 10 |
 | 10 | The number is equal to 10 |
-| 15 | The number is higher than 10 |
+| 10.5 | The number is higher than 10 |
 | abc | Please enter a valid number! |
-| Empty | Please enter a valid number! |
-
-**Output screenshots:**
-
-_Add your Q2 screenshots here._
+| empty | Please enter a valid number! |
 
 ---
 
@@ -85,15 +75,10 @@ This webpage generates an ordered list containing numbers from 1 to 5 when the u
 - Adding elements using `appendChild()`.
 
 **How to run:**
-
 1. Open the `Q3-Number-Generator` folder.
 2. Open `index.html` in a web browser.
 3. Click the "Generate" button.
 4. An ordered list containing numbers 1 to 5 will appear.
-
-**Output screenshot:**
-
-_Add your Q3 screenshot here._
 
 ---
 
